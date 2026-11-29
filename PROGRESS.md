@@ -1,6 +1,6 @@
 # Day-Type Routine Sorter - progress
 
-Last updated: 19 Nov 2026
+Last updated: 29 Nov 2026
 
 ## Status
 Green - Live. GitHub Actions sorts the Todoist Routine board every morning
@@ -29,6 +29,10 @@ summer). Now in a week of real use before tuning.
   - Week-1 aids: Inbox task "Sorter notes" (comment on it when a card lands
     wrong); one-off scheduled review Thu 26 Nov 12:40 sends a report and
     the Session 4 prompt.
+- 29 Nov 2026: Paul renamed "Sorter notes" to "Routine board issues" and
+  moved it from the Inbox to the Routine project (no section, no due date,
+  same task id `6j3cj86R2gcWHxvj`). It has no slot line, so the sorter
+  leaves it alone. Week-1 review ran on 26 Nov; no comments logged by 29 Nov.
 - Earlier (Sessions 1-2, 19 Nov 2026): design agreed (DESIGN.md); `sorter.py`
   built with offline tests; Not today section and slot lines set up in
   Todoist; live dry runs matched the concept table.
@@ -49,8 +53,9 @@ summer). Now in a week of real use before tuning.
   task whose content the script edits.
 
 ## Next steps
-1. Use it for a week. Note any card that lands in the wrong slot, and any
-   morning the board wasn't sorted.
+1. Keep using it. Comment on the Routine task "Routine board issues" when a
+   card lands in the wrong slot or a morning isn't sorted (or fix the slot
+   line in the task's description directly).
 2. Session 4: tune slot lines from those notes; review the week's run
    history in GitHub Actions.
 3. Later: Outlook all-day event check (DESIGN.md, step 2); other projects.
@@ -58,7 +63,8 @@ summer). Now in a week of real use before tuning.
 Next-session prompt:
 > Start session 4 of the Kanban day-type sorter. Read PROGRESS.md and
 > DESIGN.md on `main`. Review the last week of "Sort Routine board" runs in
-> GitHub Actions, then help me tune slot lines from these notes: [paste notes].
+> GitHub Actions, then read the comments on my Todoist task "Routine board
+> issues" (Routine project, id 6j3cj86R2gcWHxvj) and help me tune slot lines.
 
 ## Open questions and blockers
 - None.
