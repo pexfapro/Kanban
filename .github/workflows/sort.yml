@@ -1,5 +1,5 @@
-# Sorts the Todoist Routine board by today's day type. See DESIGN.md.
-name: Sort Routine board
+# Sorts the Todoist Model Days board by today's day type. See DESIGN.md.
+name: Sort Model Days board
 
 on:
   schedule:
@@ -17,7 +17,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: sort-routine
+  group: sort-model-days
   cancel-in-progress: false
 
 jobs:

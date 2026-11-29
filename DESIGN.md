@@ -1,4 +1,4 @@
-# Day-Type Routine Sorter: design
+# Model Days Sorter: design
 
 Concept page (interactive): https://claude.ai/artifact/TMuhGtZn9eikFDsGfQEQpo
 
@@ -13,7 +13,8 @@ description, and a small scheduled script moves every card into the right
 section for today's day type.
 
 ## Scope (v1)
-- Todoist project **Routine** only (`6gm33Rmg3w725pq3`). Other projects later.
+- Todoist project **Model Days** only (`6gm33Rmg3w725pq3`; called Routine
+  until 29 Nov 2026). The script finds it by id, so its name doesn't matter. Other projects later.
 - Sections used: Morning, Afternoon, Evening, Wind down, Anytime, plus a new
   **Not today** section (last on the board) for tasks that don't apply today.
 - Tasks with no slot line are never touched (e.g. `1000>1` in Habits, Weekly
@@ -51,7 +52,7 @@ office: evening | wfh: afternoon | off: morning
 ## 2. Working out today's day type
 Precedence, highest first:
 
-1. **Override task**: a task in Routine titled `Day: office`, `Day: wfh` or
+1. **Override task**: a task in Model Days titled `Day: office`, `Day: wfh` or
    `Day: off`, due on the date it applies to. Can be created days ahead from
    the iPhone (e.g. a bank holiday). The script parks it in Not today and
    deletes override tasks whose date has passed.
@@ -87,4 +88,4 @@ Time zone: Europe/London.
 
 ## Later
 - Calendar day-type source (see step 2 above).
-- Other projects besides Routine.
+- Other projects besides Model Days.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Day-type routine sorter for Todoist.
+"""Model Days sorter for Todoist.
 
-Moves each task in the Routine project into the section that matches today's
+Moves each task in the Model Days project into the section that matches today's
 day type (office / wfh / off). See DESIGN.md for the rules.
 
 Usage:

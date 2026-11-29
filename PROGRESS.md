@@ -1,9 +1,9 @@
-# Day-Type Routine Sorter - progress
+# Model Days Sorter - progress
 
 Last updated: 29 Nov 2026
 
 ## Status
-Green - Live. GitHub Actions sorts the Todoist Routine board every morning
+Green - Live. GitHub Actions sorts the Todoist Model Days board every morning
 (hourly 04:07-10:07 UTC = 04:07-10:07 London in winter, 05:07-11:07 in
 summer). Now in a week of real use before tuning.
 
@@ -33,6 +33,11 @@ summer). Now in a week of real use before tuning.
   moved it from the Inbox to the Routine project (no section, no due date,
   same task id `6j3cj86R2gcWHxvj`). It has no slot line, so the sorter
   leaves it alone. Week-1 review ran on 26 Nov; no comments logged by 29 Nov.
+- 29 Nov 2026: Paul renamed the Todoist project Routine to "Model Days"; the
+  notes task became "Model Days board issues". Docs, the workflow name
+  ("Sort Model Days board") and the one-page guide updated to match. No code
+  change: the script finds the project by id. Runs before 29 Nov are listed
+  under the old workflow name, "Sort Routine board".
 - Earlier (Sessions 1-2, 19 Nov 2026): design agreed (DESIGN.md); `sorter.py`
   built with offline tests; Not today section and slot lines set up in
   Todoist; live dry runs matched the concept table.
@@ -51,9 +56,11 @@ summer). Now in a week of real use before tuning.
 - 19 Nov 2026: Add a status card showing today's day type - because the
   board gave no sign of which day it was sorted for. The card is the one
   task whose content the script edits.
+- 29 Nov 2026: Todoist project Routine renamed "Model Days" (Paul). Same
+  project id, so the sorter needed no code change.
 
 ## Next steps
-1. Keep using it. Comment on the Routine task "Routine board issues" when a
+1. Keep using it. Comment on the Model Days task "Model Days board issues" when a
    card lands in the wrong slot or a morning isn't sorted (or fix the slot
    line in the task's description directly).
 2. Session 4: tune slot lines from those notes; review the week's run
@@ -62,23 +69,25 @@ summer). Now in a week of real use before tuning.
 
 Next-session prompt:
 > Start session 4 of the Kanban day-type sorter. Read PROGRESS.md and
-> DESIGN.md on `main`. Review the last week of "Sort Routine board" runs in
-> GitHub Actions, then read the comments on my Todoist task "Routine board
-> issues" (Routine project, id 6j3cj86R2gcWHxvj) and help me tune slot lines.
+> DESIGN.md on `main`. Review the last week of "Sort Model Days board" runs
+> in GitHub Actions (called "Sort Routine board" before 29 Nov), then read the
+> comments on my Todoist task "Model Days board issues" (Model Days project,
+> id 6j3cj86R2gcWHxvj) and help me tune slot lines.
 
 ## Open questions and blockers
 - None.
 
 ## How to use it
 - Override a day from the iPhone: Todoist Quick Add
-  `Day: office|wfh|off #Routine <date>` (e.g. `Day: off #Routine 24 dec`).
-- Run it now: GitHub → Actions → Sort Routine board → Run workflow.
+  `Day: office|wfh|off <date>` plus the Model Days project (e.g. type
+  `Day: off 24 dec #Model` and pick Model Days from the suggestions).
+- Run it now: GitHub → Actions → Sort Model Days board → Run workflow.
 - Change the weekly pattern: `config.json`. Change a task's slots: edit the
   slot line in its Todoist description (`office: … | wfh: … | off: …`).
 
 ## Key files
 - `DESIGN.md` - rules: slot lines, day-type precedence, scope.
 - `sorter.py` / `test_sorter.py` - the sorter and its offline tests.
-- `config.json` - time zone, Routine project id, weekly pattern.
+- `config.json` - time zone, Model Days project id, weekly pattern.
 - `.github/workflows/sort.yml` - the schedule.
 - Concept page: https://claude.ai/artifact/TMuhGtZn9eikFDsGfQEQpo
